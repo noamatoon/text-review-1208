@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>הנפשות טקסט בסגנון סתיו</title>
+<meta name="claude:search" content="A Hebrew review page for a new on-screen text animation style in short vertical videos. It shows reference clips of a two-tier key-sentence text style (small setup line, big coloured key line in a different font) and six storyboard stills of the same idea applied to a new speaker in a gold brand colour, with a short spec. Reviewers watch the clips and approve the direction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c1b19;--muted:#6b675f;--line:#e4e0d6;--gold:#b8972f;--goldbg:#f4ecd2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141412;--card:#1e1d1a;--ink:#f1eee6;--muted:#a39e92;--line:#2f2d28;--gold:#E1C466;--goldbg:#2c2717}}
+:root[data-theme="dark"]{--bg:#141412;--card:#1e1d1a;--ink:#f1eee6;--muted:#a39e92;--line:#2f2d28;--gold:#E1C466;--goldbg:#2c2717}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Assistant,system-ui,sans-serif;font-size:17px;line-height:1.55}
+main{max-width:1180px;margin:0 auto;padding:40px 16px 80px}
+h1{font-size:34px;font-weight:800;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:24px;font-weight:800;margin:56px 0 6px}
+.lede{color:var(--muted);margin:0 0 8px;max-width:760px}
+.note{background:var(--goldbg);border-radius:12px;padding:16px 18px;margin:22px 0 0;max-width:820px}
+.note b{color:var(--gold)}
+.grid{display:grid;gap:14px;margin-top:18px}
+.stav{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.ours{grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:22px}
+.sb{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.vote{display:flex;gap:8px;margin-top:10px}
+.vote button{flex:1;font:inherit;font-weight:700;font-size:16px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.vote button.on.yes{background:#2f7d4f;border-color:#2f7d4f;color:#fff}
+.vote button.on.no{background:#b3402f;border-color:#b3402f;color:#fff}
+.sb textarea,.general textarea{width:100%;margin-top:8px;font:inherit;font-size:15px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical;min-height:44px}
+.saved{font-size:13px;color:var(--muted);min-height:18px;margin-top:4px}
+.general{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:22px;max-width:820px}
+.send{background:var(--goldbg);border-radius:14px;padding:16px 18px;margin-top:22px;max-width:820px}
+.send .hint{margin:4px 0 10px;color:var(--muted);font-size:15px}
+.sendrow{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:800;font-size:17px;padding:12px 20px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;text-decoration:none;display:inline-block}
+.btn.wa{background:#1f9d55;color:#fff}
+#preview{width:100%;margin-top:10px;font:inherit;font-size:14px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+figure{margin:0;min-width:0}
+.clip video,.sb img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#000;display:block}
+.clip figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+.sb figcaption{margin-top:8px;font-size:14px}
+.sb figcaption b{display:block;font-size:15px}
+.sb figcaption span{color:var(--muted)}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:18px}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.tier h3{margin:0 0 8px;font-size:17px}
+.tier ul{margin:0;padding-inline-start:18px;color:var(--muted)}
+.tier li{margin:2px 0}
+.swatch{display:inline-block;width:14px;height:14px;border-radius:3px;background:#E1C466;vertical-align:-2px;margin-inline-end:6px}
+.rules{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin-top:14px}
+.rules li{margin:4px 0}
+</style></head><body><main>
+<h1>הנפשות טקסט בסגנון סתיו</h1>
+<p class="lede">לקחנו מסתיו את הקונספט והעיצוב: שורה קטנה ושקטה שמכינה, ומיד אחריה משפט המפתח בצבע ובפונט אחר. את ההנפשות ואת הסאונד שלו לא מעתיקים.</p>
+<div class="note"><b>מה קנזי ביקשה:</b> היום הטקסט ענק ולא בפרופורציה, וכל המשפט באותו גודל, משקל וצבע, אז זה נראה זרוק. ההנפשות צריכות להיות כמו של סתיו: משפט ראשון קטן במשקל רגיל, ומיד אחריו משפט מפתח שמקבל צבע ופונט אחר. אצל תבל הצבע הוא הזהב של המותג.</div>
+
+<h2>1. הסטוריבורד שלנו לתבל</h2>
+<p class="lede">שישה פריימים סטילס על צילומים אמיתיים של תבל, עם משפטים מהמודעות שלו. לכל פריים: כן או לא, ושורה לדיוקים. בסוף הדף יש כפתור ששולח את כל ההערות בווצאפ. התנועה מתוארת במפרט למטה.</p>
+<div class="grid ours"><figure class="sb" data-id="f01"><img src="ours/sb_01.jpg" alt="פריים 01"><figcaption><b>01 · שאלה פותחת</b><span>שורת הקשר קטנה, והשאלה עצמה בזהב. בלי שורה שלישית.</span></figcaption><div class="vote"><button data-v="yes" class="yes">כן</button><button data-v="no" class="no">לא</button></div><textarea placeholder="דיוקים לפריים הזה"></textarea><div class="saved"></div></figure><figure class="sb" data-id="f02"><img src="ours/sb_02.jpg" alt="פריים 02"><figcaption><b>02 · מספר + עקיצה</b><span>המספר הוא שורת המפתח. שורה שלישית דקה סוגרת את המחשבה.</span></figcaption><div class="vote"><button data-v="yes" class="yes">כן</button><button data-v="no" class="no">לא</button></div><textarea placeholder="דיוקים לפריים הזה"></textarea><div class="saved"></div></figure><figure class="sb" data-id="f03"><img src="ours/sb_03.jpg" alt="פריים 03"><figcaption><b>03 · מספר מנוגד</b><span>אותו מבנה כמו 02, כדי שהצופה ירגיש את הניגוד בין שני המספרים.</span></figcaption><div class="vote"><button data-v="yes" class="yes">כן</button><button data-v="no" class="no">לא</button></div><textarea placeholder="דיוקים לפריים הזה"></textarea><div class="saved"></div></figure><figure class="sb" data-id="f04"><img src="ours/sb_04.jpg" alt="פריים 04"><figcaption><b>04 · הבטחה פשוטה</b><span>"5 דקות בחודש" הוא הפאנץ'. ההקשר השלילי שקט מעליו.</span></figcaption><div class="vote"><button data-v="yes" class="yes">כן</button><button data-v="no" class="no">לא</button></div><textarea placeholder="דיוקים לפריים הזה"></textarea><div class="saved"></div></figure><figure class="sb" data-id="f05"><img src="ours/sb_05.jpg" alt="פריים 05"><figcaption><b>05 · היכרות</b><span>מילה אחת בלבן בתוך שורת המפתח ("אני"), כמו אצל סתיו. שם הקהילה בגרשיים.</span></figcaption><div class="vote"><button data-v="yes" class="yes">כן</button><button data-v="no" class="no">לא</button></div><textarea placeholder="דיוקים לפריים הזה"></textarea><div class="saved"></div></figure><figure class="sb" data-id="f06"><img src="ours/sb_06.jpg" alt="פריים 06"><figcaption><b>06 · הוכחה</b><span>מספר ההוכחה בזהב, ושורה שלישית דקה עם התוצאה.</span></figcaption><div class="vote"><button data-v="yes" class="yes">כן</button><button data-v="no" class="no">לא</button></div><textarea placeholder="דיוקים לפריים הזה"></textarea><div class="saved"></div></figure></div>
+<div class="general" data-id="general"><b>הערה כללית על הכיוון</b><textarea placeholder="משהו שחל על כל הפריימים: גודל, פונט, צבע, מיקום..."></textarea><div class="saved"></div></div>
+<div class="send"><b>סיימת? שולחים את ההערות</b>
+<p class="hint">ההערות נשמרות בטלפון שלך גם אם סוגרים את הדף. כשמסיימים, לוחצים על אחד הכפתורים.</p>
+<div class="sendrow"><a id="wa" class="btn wa" href="https://wa.me/" target="_blank" rel="noopener">שליחה בווצאפ</a><button id="copy" class="btn">העתקת ההערות</button></div>
+<div class="saved" id="copymsg"></div>
+<textarea id="preview" readonly rows="8"></textarea></div>
+
+<h2>2. המפרט</h2>
+<div class="spec">
+ <div class="tier"><h3>שורת הקשר (קטנה)</h3><ul><li>Assistant Regular, לבן, צל כהה חזק</li><li>בערך 58px בפריים 1080</li><li>צמודה לשורת המפתח, כמעט בלי רווח</li><li>שורה אחת, מכינה את המשפט</li></ul></div>
+ <div class="tier"><h3>שורת המפתח (הפאנץ')</h3><ul><li>Karantina Bold: פונט צר ועבה, שונה מפונט הכתוביות</li><li><span class="swatch"></span>זהב תבל ‎#E1C466</li><li>בערך 136px, פי 2.3 משורת ההקשר</li><li>מילה אחת לבנה בתוכה מותרת</li></ul></div>
+ <div class="tier"><h3>שורה שלישית (לא חובה)</h3><ul><li>Assistant ExtraLight, לבן, צל כהה חזק כדי שהטקסט הדק ייקרא</li><li>צמודה לשורת המפתח</li><li>בערך 84px: דקה אבל גדולה</li><li>סוגרת את המחשבה, מספר או ציטוט</li></ul></div>
+</div>
+<ol class="rules">
+ <li><b>מיקום וגודל:</b> הבלוק ממורכז בגובה הכתוביות, מתחת לפנים, ברוחב עד כ-75% מהפריים. כל הבלוק לא יותר מכרבע מגובה הפריים.</li>
+ <li><b>כמה:</b> משפט מפתח אחד לכל הנפשה, ואחת או שתיים בסרטון. כל השאר כתוביות רגילות. בזמן ההנפשה הכתוביות כבויות.</li>
+ <li><b>תנועה:</b> כל שורה נכנסת על המילה שלה בדיבור, fade קצר עם מעט blur (כ-4 פריימים). השורות נבנות אחת מתחת לשנייה ונשארות במקום. יציאה קצרה מהכניסה, כל הבלוק יחד, בלי bounce.</li>
+ <li><b>ניגודיות:</b> צל רך כהה מתחת לטקסט, כי הזהב נבלע על החולצה הלבנה בלי צל.</li>
+ <li><b>סאונד:</b> סאונד רך מהספרייה שלנו על כל שורה שנכנסת. לא את הסאונד של סתיו.</li>
+</ol>
+
+<h2>3. הרפרנס: 35 רגעים מהסרטונים של סתיו</h2>
+<p class="lede">כל הרגעים מ-15 הסרטונים הגמורים שלו. לחצו על פריים כדי לנגן את הקטע (מתחיל כשנייה וחצי לפני משפט המפתח).</p>
+<div class="grid stav"><figure class="clip"><video src="stav/01_1.mp4" poster="stav/01_1.jpg" controls preload="none" playsinline></video><figcaption>01 · יצרתי תוכן</figcaption></figure><figure class="clip"><video src="stav/01_2.mp4" poster="stav/01_2.jpg" controls preload="none" playsinline></video><figcaption>01 · יצרתי תוכן</figcaption></figure><figure class="clip"><video src="stav/01_3.mp4" poster="stav/01_3.jpg" controls preload="none" playsinline></video><figcaption>01 · יצרתי תוכן</figcaption></figure><figure class="clip"><video src="stav/02_1.mp4" poster="stav/02_1.jpg" controls preload="none" playsinline></video><figcaption>02 · סטוריטלינג</figcaption></figure><figure class="clip"><video src="stav/02_2.mp4" poster="stav/02_2.jpg" controls preload="none" playsinline></video><figcaption>02 · סטוריטלינג</figcaption></figure><figure class="clip"><video src="stav/03_1.mp4" poster="stav/03_1.jpg" controls preload="none" playsinline></video><figcaption>03 · לונדון</figcaption></figure><figure class="clip"><video src="stav/03_2.mp4" poster="stav/03_2.jpg" controls preload="none" playsinline></video><figcaption>03 · לונדון</figcaption></figure><figure class="clip"><video src="stav/04_1.mp4" poster="stav/04_1.jpg" controls preload="none" playsinline></video><figcaption>04 · להיות בעלי עסק</figcaption></figure><figure class="clip"><video src="stav/04_2.mp4" poster="stav/04_2.jpg" controls preload="none" playsinline></video><figcaption>04 · להיות בעלי עסק</figcaption></figure><figure class="clip"><video src="stav/04_3.mp4" poster="stav/04_3.jpg" controls preload="none" playsinline></video><figcaption>04 · להיות בעלי עסק</figcaption></figure><figure class="clip"><video src="stav/05_1.mp4" poster="stav/05_1.jpg" controls preload="none" playsinline></video><figcaption>05 · אוטנטיות</figcaption></figure><figure class="clip"><video src="stav/05_2.mp4" poster="stav/05_2.jpg" controls preload="none" playsinline></video><figcaption>05 · אוטנטיות</figcaption></figure><figure class="clip"><video src="stav/06_1.mp4" poster="stav/06_1.jpg" controls preload="none" playsinline></video><figcaption>06 · לא קונים בכלל תוכן</figcaption></figure><figure class="clip"><video src="stav/06_2.mp4" poster="stav/06_2.jpg" controls preload="none" playsinline></video><figcaption>06 · לא קונים בכלל תוכן</figcaption></figure><figure class="clip"><video src="stav/10_1.mp4" poster="stav/10_1.jpg" controls preload="none" playsinline></video><figcaption>10 · לא חסרים לכם סרטונים</figcaption></figure><figure class="clip"><video src="stav/10_2.mp4" poster="stav/10_2.jpg" controls preload="none" playsinline></video><figcaption>10 · לא חסרים לכם סרטונים</figcaption></figure><figure class="clip"><video src="stav/10_3.mp4" poster="stav/10_3.jpg" controls preload="none" playsinline></video><figcaption>10 · לא חסרים לכם סרטונים</figcaption></figure><figure class="clip"><video src="stav/11_1.mp4" poster="stav/11_1.jpg" controls preload="none" playsinline></video><figcaption>11 · ספצפיות</figcaption></figure><figure class="clip"><video src="stav/11_2.mp4" poster="stav/11_2.jpg" controls preload="none" playsinline></video><figcaption>11 · ספצפיות</figcaption></figure><figure class="clip"><video src="stav/12_1.mp4" poster="stav/12_1.jpg" controls preload="none" playsinline></video><figcaption>12 · לבנות מערכת</figcaption></figure><figure class="clip"><video src="stav/12_2.mp4" poster="stav/12_2.jpg" controls preload="none" playsinline></video><figcaption>12 · לבנות מערכת</figcaption></figure><figure class="clip"><video src="stav/13_1.mp4" poster="stav/13_1.jpg" controls preload="none" playsinline></video><figcaption>13 · סטודיו קטן</figcaption></figure><figure class="clip"><video src="stav/13_2.mp4" poster="stav/13_2.jpg" controls preload="none" playsinline></video><figcaption>13 · סטודיו קטן</figcaption></figure><figure class="clip"><video src="stav/14_1.mp4" poster="stav/14_1.jpg" controls preload="none" playsinline></video><figcaption>14 · השאיפה ל100k</figcaption></figure><figure class="clip"><video src="stav/14_2.mp4" poster="stav/14_2.jpg" controls preload="none" playsinline></video><figcaption>14 · השאיפה ל100k</figcaption></figure><figure class="clip"><video src="stav/15_1.mp4" poster="stav/15_1.jpg" controls preload="none" playsinline></video><figcaption>15 · השקעה בעסק</figcaption></figure><figure class="clip"><video src="stav/15_2.mp4" poster="stav/15_2.jpg" controls preload="none" playsinline></video><figcaption>15 · השקעה בעסק</figcaption></figure><figure class="clip"><video src="stav/16_1.mp4" poster="stav/16_1.jpg" controls preload="none" playsinline></video><figcaption>16 · פחד להיות מכירתי</figcaption></figure><figure class="clip"><video src="stav/16_2.mp4" poster="stav/16_2.jpg" controls preload="none" playsinline></video><figcaption>16 · פחד להיות מכירתי</figcaption></figure><figure class="clip"><video src="stav/16_3.mp4" poster="stav/16_3.jpg" controls preload="none" playsinline></video><figcaption>16 · פחד להיות מכירתי</figcaption></figure><figure class="clip"><video src="stav/17_1.mp4" poster="stav/17_1.jpg" controls preload="none" playsinline></video><figcaption>17 · מבריחים מתאמנים</figcaption></figure><figure class="clip"><video src="stav/17_2.mp4" poster="stav/17_2.jpg" controls preload="none" playsinline></video><figcaption>17 · מבריחים מתאמנים</figcaption></figure><figure class="clip"><video src="stav/17_3.mp4" poster="stav/17_3.jpg" controls preload="none" playsinline></video><figcaption>17 · מבריחים מתאמנים</figcaption></figure><figure class="clip"><video src="stav/18_1.mp4" poster="stav/18_1.jpg" controls preload="none" playsinline></video><figcaption>18 · תמיד יהיה מישהו טוב יותר</figcaption></figure><figure class="clip"><video src="stav/18_2.mp4" poster="stav/18_2.jpg" controls preload="none" playsinline></video><figcaption>18 · תמיד יהיה מישהו טוב יותר</figcaption></figure></div>
+</main>
+<script>
+(()=>{
+  const KEY='stav-text-review-v1';
+  let state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}}
+  const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+  const cards=[...document.querySelectorAll('[data-id]')];
+  const label=c=>c.dataset.id==='general'?'הערה כללית':(c.querySelector('figcaption b')?.textContent||c.dataset.id);
+  const text=()=>{const lines=['הערות על הנפשות הטקסט בסגנון סתיו (תבל):',''];
+    cards.forEach(c=>{const st=state[c.dataset.id]||{};const v=st.vote==='yes'?'כן':st.vote==='no'?'לא':'';const n=(st.note||'').trim();
+      if(c.dataset.id==='general'){if(n){lines.push('');lines.push('כללי: '+n)}return}
+      lines.push(label(c)+': '+(v||'לא סומן')+(n?' | '+n:''))});
+    return lines.join('\n')};
+  const wa=document.getElementById('wa'),pv=document.getElementById('preview'),msg=document.getElementById('copymsg');
+  const refresh=()=>{const t=text();pv.value=t;wa.href='https://wa.me/?text='+encodeURIComponent(t)};
+  const paint=c=>{const st=state[c.dataset.id]||{};c.querySelectorAll('.vote button').forEach(b=>b.classList.toggle('on',b.dataset.v===st.vote));c.querySelector('textarea').value=st.note||''};
+  cards.forEach(c=>{paint(c);
+    c.querySelectorAll('.vote button').forEach(b=>b.addEventListener('click',()=>{const st=state[c.dataset.id]||(state[c.dataset.id]={});st.vote=st.vote===b.dataset.v?'':b.dataset.v;store();paint(c);refresh()}));
+    const ta=c.querySelector('textarea');ta.addEventListener('input',()=>{(state[c.dataset.id]||(state[c.dataset.id]={})).note=ta.value;store();refresh();
+      const m=c.querySelector('.saved');if(m){m.textContent='נשמר'}})});
+  document.getElementById('copy').addEventListener('click',async()=>{const t=text();
+    try{await navigator.clipboard.writeText(t);msg.textContent='הועתק. אפשר להדביק בווצאפ.'}
+    catch(e){pv.focus();pv.select();msg.textContent='סמני את הטקסט בתיבה למטה והעתיקי ידנית.'}});
+  refresh();
+})();
+</script>
+</body></html>
